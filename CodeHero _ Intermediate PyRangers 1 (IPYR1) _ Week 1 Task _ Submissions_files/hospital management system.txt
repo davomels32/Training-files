@@ -1,0 +1,114 @@
+# --- Data Storage ---
+patients = []
+doctors = []
+appointments = []
+
+# --- Functions ---
+
+def add_patient():
+    name = input("Enter patient name: ")
+    age = input("Enter patient age: ")
+    gender = input("Enter patient gender: ")
+    patients.append({"name": name, "age": age, "gender": gender})
+    print(f"✅ Patient {name} added.\n")
+
+def add_doctor():
+    name = input("Enter doctor name: ")
+    specialty = input("Enter doctor specialty: ")
+    doctors.append({"name": name, "specialty": specialty})
+    print(f"✅ Doctor {name} added.\n")
+
+def book_appointment():
+    if not patients or not doctors:
+        print("❗ Add patients and doctors first.\n")
+        return
+    print("Patients:")
+    for i, p in enumerate(patients):
+        print(f"{i+1}. {p['name']}")
+    p_index = int(input("Select patient number: ")) - 1
+
+    print("Doctors:")
+    for i, d in enumerate(doctors):
+        print(f"{i+1}. Dr. {d['name']} - {d['specialty']}")
+    d_index = int(input("Select doctor number: ")) - 1
+
+    date = input("Enter appointment date (DD-MM-YYYY): ")
+    appointments.append({
+        "patient": patients[p_index]['name'],
+        "doctor": doctors[d_index]['name'],
+        "date": date
+    })
+    print("✅ Appointment booked.\n")
+
+def view_patients():
+    if not patients:
+        print("No patients found.\n")
+        return
+    print("--- Patients ---")
+    for i, p in enumerate(patients):
+        print(f"{i+1}. {p['name']} | Age: {p['age']} | Gender: {p['gender']}")
+    print()
+
+def view_doctors():
+    if not doctors:
+        print("No doctors found.\n")
+        return
+    print("--- Doctors ---")
+    for i, d in enumerate(doctors):
+        print(f"{i+1}. Dr. {d['name']} | Specialty: {d['specialty']}")
+    print()
+
+def view_appointments():
+    if not appointments:
+        print("No appointments found.\n")
+        return
+    print("--- Appointments ---")
+    for i, a in enumerate(appointments):
+        print(f"{i+1}. {a['patient']} with Dr. {a['doctor']} on {a['date']}")
+    print()
+
+def generate_bill():
+    if not patients:
+        print("No patients found.\n")
+        return
+    print("Patients:")
+    for i, p in enumerate(patients):
+        print(f"{i+1}. {p['name']}")
+    p_index = int(input("Select patient number: ")) - 1
+    service = input("Enter service (Consultation/Scan/Lab Test): ")
+    amount = float(input("Enter amount: "))
+    print(f"\n--- BILL ---\nPatient: {patients[p_index]['name']}\nService: {service}\nAmount: ${amount:.2f}\n")
+
+# --- Main Program Loop ---
+while True:
+    print("\n--- Hospital Management System ---")
+    print("1. Add Patient")
+    print("2. Add Doctor")
+    print("3. Book Appointment")
+    print("4. View Patients")
+    print("5. View Doctors")
+    print("6. View Appointments")
+    print("7. Generate Bill")
+    print("8. Exit")
+
+    choice = input("Select an option (1-8): ")
+
+    if choice == "1":
+        add_patient()
+    elif choice == "2":
+        add_doctor()
+    elif choice == "3":
+        book_appointment()
+    elif choice == "4":
+        view_patients()
+    elif choice == "5":
+        view_doctors()
+    elif choice == "6":
+        view_appointments()
+    elif choice == "7":
+        generate_bill()
+    elif choice == "8":
+        print("Goodbye! 👋")
+        break
+    else:
+        print("Invalid choice. Try again.\n")

@@ -1,0 +1,18 @@
+Develop a Weather App in python
+:
+using the following data and concept
+    weather_data = 
+Day 1: cloudy, Temperature: 22°C
+Day 2: sunny, Temperature: 28°C
+Day 3: rainy, Temperature: 16°C
+Day 4: cloudy, Temperature: 20°C
+Day 5: sunny, Temperature: 25°C
+Day 6: rainy, Temperature: 18°C
+Day 7: sunny, Temperature: 27°C
+Day 8: cloudy, Temperature: 21°C
+Day 9: sunny, Temperature: 24°C
+Day 10: rainy, Temperature: 15°C
+
+   Use control flow and conditionals to handle different weather conditions (e.g., sunny, rainy, snowy).
+   Implement loops and iteration to provide weather forecasts for multiple days.
+   Use functions to modularize code for fetching weather data, parsing the data, and displaying forecasts. allow the user to describe the weather conditions

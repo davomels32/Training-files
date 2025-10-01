@@ -1,0 +1,55 @@
+Slide 1: Exploring Sound in Scratch
+
+Welcome back, explorers!
+Today, we're diving into the world of sound and music in Scratch.
+Get ready to make your projects even more exciting with sound effects and music!
+Slide 2: Adding Sound Effects to Sprites
+
+Did you know you can make your sprites play sounds?
+Let's learn how to add sound effects to your sprites using the "Play Sound" block.
+Slide 3: Playing a Sound with "Play Sound" Block
+
+The "Play Sound" block lets your sprite play a sound effect.
+Try making your sprite play a sound when it moves or when it's clicked.
+Slide 4: Changing Volume and Tempo of a Sound
+
+You can change how loud a sound is and how fast it plays.
+Use the sound settings to adjust volume and tempo to match your project's mood.
+Slide 5: Playing Music in the Background
+
+Imagine having background music in your game or story!
+We'll learn how to play music using the "Start Sound" block.
+Slide 6: Adding Background Music with "Start Sound" Block
+
+The "Start Sound" block plays music that continues in the background.
+Let's add some awesome background music to our project!
+Slide 7: Using "Stop All Sounds" Block
+
+What if you want to stop the music playing in your project?
+The "Stop All Sounds" block is your solution!
+Slide 8: Activity Time!
+
+It's time to give your projects a musical makeover!
+Choose a sound effect for your class work.
+Slide 9: Share and Present
+
+Share your projects with sound effects and music with the group.
+Present your projects and tell us how you used sound to enhance your story or game.
+Slide 10: Recap and Conclusion
+
+Let's review what we've learned: adding sound effects, playing sounds, adjusting volume and tempo, playing background music, and stopping sounds.
+You're now sound experts in Scratch!
+Slide 11: Q&A and Feedback
+
+Have any questions about adding sounds? Ask away!
+We'd love to hear your thoughts on this session.
+Slide 12: Keep Creating with Sound!
+
+Sound adds a new dimension to your projects. Keep exploring and experimenting!
+You're on your way to becoming amazing Scratch creators.
+Assignment: Sound-Enhanced Story/Game
+
+Your assignment is to take your interactive story/game from the previous assignment and add sound effects and background music to it.
+Use the "Play Sound," "Start Sound," and "Stop All Sounds" blocks to make your project more engaging.
+Think about how different sounds can enhance different parts of your project.
+Share your sound-enhanced creation with the group and get ready to showcase it.

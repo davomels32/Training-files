@@ -1,0 +1,3 @@
+
+
+Recipe Manager: Create a program for managing recipes. Allow users to add, edit, and search for recipes by ingredients or categories. Use functions to organize recipe data.

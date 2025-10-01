@@ -1,0 +1,5 @@
+Task 1: Write a Python program that checks if a given number is even or odd.
+Task 2: Create a program that checks if a user's age is eligible for voting (18 years and older) and outputs an appropriate message.
+Task 3: Write a program to determine if a given number is positive, negative, or zero.
+Task 4: Create a program that checks if a student's grade falls into different letter grade ranges.
+Task 5: Write a Python code to check if a person is eligible for loan. Note; you are only eligible if you earn above $5000

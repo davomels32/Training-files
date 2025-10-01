@@ -1,0 +1,10 @@
+
+
+
+
+
+
+
+
+
+Student Grade Tracker: Design a program for teachers to input grades of about 8 different courses, name, class, age, the courses, calculate averages, and generate reports. Use conditional statements to determine letter grades, visualize their grades.

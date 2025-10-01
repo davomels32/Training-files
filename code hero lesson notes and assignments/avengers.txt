@@ -1,0 +1,3 @@
+
+Task 1: Write a Python program that takes a person's age as input. Use if-elif-else statements to categorize the age into "child" (0-12), "teenager" (13-19), "young adult" (20-29), or "adult" (30+). Print the corresponding category.
+Task 2: Design a Python program that checks if a given year is a leap year. A leap year is divisible by 4 but not divisible by 100, unless it's also divisible by 400. Use logical operators to check the conditions and print whether the year is a leap year or not.

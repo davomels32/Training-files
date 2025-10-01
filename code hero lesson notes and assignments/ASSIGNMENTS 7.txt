@@ -1,0 +1,22 @@
+SCRATCHERS
+Task 1:Your task is to create a short melody using Scratch's "play note" blocks. 
+Task 2: Explore the world of instruments in Scratch! Your goal is to experiment with different instruments and create a unique sound.
+
+
+
+
+
+PYRANGER
+Task 1: Create a list of your favorite colors and print the second color in the list.
+
+
+Task 2: Remove green from the list and print out your result. Also, check if the list was properly created (there is an error in the list fix it).
+colors = ["red", purple, blue, "green", "yellow“, “21”]
+
+
+Task 3: How many elements are in the list 'names'? 
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+
+
+Task 4: Add the number 15 to the list and print the result. 
+numbers = [10, 23, 39, 34, 20]

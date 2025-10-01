@@ -1,0 +1,109 @@
+: Introduction to Programming and Scratch Basics
+
+Slide 1: Introduction
+
+Title: Introduction to Programming and Scratch Basics
+Briefly introduce the workshop's goals and the plan for the next few days.
+Emphasize the importance of coding skills and problem-solving in today's world.
+Slide 2: What is Programming?
+
+Title: What is Programming?
+Define programming and its significance.
+Mention how programming is used in various industries.
+Slide 3: Why Learn Scratch?
+
+Title: Why Learn Scratch?
+Explain the benefits of starting with Scratch, a visual programming language.
+Highlight Scratch's user-friendly interface and suitability for beginners.
+Slide 4: Scratch Basics
+
+Title: Scratch Basics
+Display an image of the Scratch interface: stage, sprites, blocks, scripts.
+Briefly explain how Scratch uses a block-based approach to coding.
+Slide 5: Scratch Demonstration
+
+Title: Scratch Demonstration
+Display a screenshot of a simple Scratch project: moving a sprite across the stage.
+Point out how scripts are built by stacking blocks together.
+Slide 6: Hands-on Scratch
+
+Title: Hands-on Scratch
+Instruct participants to create a simple animation with a sprite.
+Provide a basic task, like making the sprite move in response to user input.
+Mention that assistance will be available.
+Day 2: Intermediate Scratch and Introduction to Python Basics
+
+Slide 1: Recap of Day 1
+
+Title: Recap of Day 1
+Summarize what was covered on the first day.
+Highlight any key takeaways from the Scratch activity.
+Slide 2: Intermediate Scratch Concepts
+
+Title: Intermediate Scratch Concepts
+Introduce concepts like variables, loops, and conditionals in Scratch.
+Display examples of how these concepts are used to create more complex scripts.
+Slide 3: Scratch Activity
+
+Title: Scratch Activity
+Assign a task involving the use of variables or loops in a Scratch project.
+Encourage participants to think creatively and apply what they've learned.
+Slide 4: Introduction to Python
+
+Title: Introduction to Python
+Introduce Python as a text-based programming language.
+Explain Python's versatility and its role in various applications.
+Slide 5: Python Basics
+
+Title: Python Basics
+Introduce basic Python concepts: variables, data types, and print statements.
+Display a simple Python script that prints a message.
+Emphasize the importance of proper indentation in Python.
+Slide 6: Python Demonstration
+
+Title: Python Demonstration
+Show a screenshot of a basic Python script that prints a message.
+Highlight the readability of Python code and its straightforward syntax.
+Day 3: Python Programming
+
+Slide 1: Recap of Day 2
+
+Title: Recap of Day 2
+Summarize the Scratch concepts covered and any notable participant projects.
+Slide 2: Python Variables and Data Types
+
+Title: Python Variables and Data Types
+Review the basics of variables and introduce different data types in Python.
+Show examples of using variables and data types in Python code.
+Slide 3: Python Control Structures
+
+Title: Python Control Structures
+Explain the concepts of loops and conditionals in Python.
+Display code examples of loops (for and while) and if statements.
+Slide 4: Hands-on Python Activity
+
+Title: Hands-on Python Activity
+Assign a task: Write a Python program that performs a simple calculation or decision-making task.
+Encourage participants to work through the problem using what they've learned.
+Day 4: Advanced Scratch Concepts and Wrap-up
+
+Slide 1: Recap of Day 3
+
+Title: Recap of Day 3
+Summarize the Python concepts covered and any participant achievements.
+Slide 2: Advanced Scratch Concepts
+
+Title: Advanced Scratch Concepts
+Introduce more advanced Scratch concepts like broadcasting, sensing, and variables.
+Display examples of how these concepts can be used to create interactive projects.
+Slide 3: Group Scratch Project
+
+Title: Group Scratch Project
+Assign a collaborative project where participants work together to create a more complex Scratch animation or game.
+Emphasize teamwork and creativity.
+Slide 4: Wrap-up and Next Steps
+
+Title: Wrap-up and Next Steps
+Review the key takeaways from the workshop as a whole.
+Provide resources for further learning in both Scratch and Python.
+Encourage participants to continue exploring coding and building on what they've learned.

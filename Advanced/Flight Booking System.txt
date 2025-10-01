@@ -1,0 +1,9 @@
+ Flight Booking System: 
+Design a program for managing flight bookings. 
+Implement classes for flights, passengers, and seats, and use conditional statements for booking validation.
+
+payments
+passangers details
+seats
+booking Validation
+    

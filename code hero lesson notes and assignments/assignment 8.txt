@@ -1,0 +1,4 @@
+Task 1: Create a Scratch project where you can add 5 numbers together to get the result
+Task 2: create a project that asks the for a user to input a value and add the values together also create a variable to store your name.
+
+Note: all answers are on the video.

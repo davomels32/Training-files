@@ -1,0 +1,14 @@
+Task 1: You are given a list of temperatures in Celsius. Your task is to write a Python program that uses the max() function to find and print the highest temperature from the list.
+
+temperatures = [25, 28, 20, 32, 18, 30]
+
+Task 2: Create a Python program that takes a list of words as input and uses the sorted() function to sort the words alphabetically. Then, print the sorted list.
+
+words = ["apple", "banana", "grape", "orange", "pear"]
+
+Task 3: How many elements are in the list 'names’? i.e. find out the length of the list. 
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+
+
+Task 4: You have a list of numbers. Write a Python program to calculate and print the sum of all the numbers using the sum() function.
+numbers = [10, 23, 39, 34, 20]

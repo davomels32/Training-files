@@ -1,0 +1,5 @@
+'''print("Welcome to my Python Program")
+name = input("Enter your name ")
+age = input("Enter your age ")
+year = input("Enter your birth year ")
+print (f"My name is {name}, I am {age} years old, my birth year is {year}")

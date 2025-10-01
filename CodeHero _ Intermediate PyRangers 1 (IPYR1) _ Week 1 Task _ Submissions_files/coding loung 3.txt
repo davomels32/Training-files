@@ -1,0 +1,13 @@
+Advanced Scratch
+Maze Explorer with Procedural Generation and a quiz added
+
+Concepts used: Lists, Advanced Movement, AI, Game Design Principles
+
+
+Intermediate pyrangers
+Create a Personal Finance Manager: Build an application to track income, expenses, budgets, and financial goals. in python
+
+
+
+intermediate Pyavengers
+Expense Tracker: Create a program that allows users to input their expenses, categorize them, and visualize their spending habits over time using graphs.

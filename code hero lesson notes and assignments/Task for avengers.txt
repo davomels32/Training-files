@@ -1,0 +1,20 @@
+Task 1:
+
+Design a Python program that employs a while loop to create a magical countdown. Start from 10 and count down to 1, printing each number. When you reach 1, unleash a celebratory message!
+
+Task 2:
+#while loop to accept the types of food you like and use q to quit
+
+food = input("Enter the food you like ")
+
+while food == "q"
+    print(f"you like {food}")
+    food = input("Enter another food you like or press q to quit the program: ")
+print ("bye")
+
+Task 3:
+Develop a Python program that generates a random magic number between 1 and 20. Use a while loop to let the user guess the number. Provide hints like "too high" or "too low" until they guess correctly.
+
+Task 4:
+Create a magical spell countdown program. Using a while loop, count down from 10 to 1, and print a unique spell chant with each countdown. When you reach 1, cast the most magical spell!
+

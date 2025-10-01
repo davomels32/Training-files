@@ -1,0 +1,18 @@
+Task 1: Create a Python program that simulates a student database. Define a dictionary for three students with the following information:
+Student 1: Name, Age, Grade
+Student 2: Name, Age, Grade
+Student 3: Name, Age, Grade
+
+Task 2: Build a Python program that prints out the meaning of a word. Create a dictionary where the keys are English words, and the values are their mean. Allow the user to input an English word, and your program should output its meaning.
+
+Task 3: Define a dictionary named book_info to represent a book. Include the following key-value pairs:
+"title": The title of your favorite book.
+"publication_year": The year the book was published.
+Print the title and publication year of the book using the dictionary.
+
+Remember to write comments explaining each step of your code. Test your program to ensure it works as expected.
+
+Task 4: Create a Python program that completes the following steps:
+
+Define a tuple named favorite_colors containing at least 5 of your favorite colors.
+Print the second color from the tuple.

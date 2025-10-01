@@ -1,0 +1,30 @@
+Inventory Management System: 
+Creating classes to model products, orders, and warehouses, with methods for adding, updating, and removing inventory items.
+Classes for Inventory Management System:
+
+    Product Class:
+        Attributes: product_id, name, price, quantity
+        Methods: update_price(), update_quantity()
+
+    Order Class:
+        Attributes: order_id, customer, products (list of Product objects), total_price
+        Methods: add_product(), remove_product(), calculate_total_price()
+
+    Warehouse Class:
+        Attributes: warehouse_id, location, inventory (dictionary mapping product IDs to Product objects)
+        Methods: add_product_to_inventory(), update_product_in_inventory(), remove_product_from_inventory()
+
+
+Student Grade Tracker:
+
+    Create a program that allows teachers to track student grades for different subjects.
+    Use classes to define a Student class with attributes like name, grades, and methods for adding grades, calculating average grade, etc.
+    Implement file handling to save and load student data from a file.
+    Use Matplotlib to visualize students' grades through histograms or line charts.
+
+Inventory Management System:
+
+    Develop a program for managing inventory in a small store.
+    Use classes to define an Item class with attributes like name, quantity, price, etc.
+    Implement functions for adding items, updating quantities, and generating reports.
+    Utilize file handling to save inventory data to a file and load it when the program starts.

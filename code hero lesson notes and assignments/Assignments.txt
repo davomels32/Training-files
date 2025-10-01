@@ -1,0 +1,23 @@
+PyRangers
+
+Task 1: Write a Python program that calculates and prints the area of a triangle given its base and height. The formula for the area of a triangle is area = 0.5 * base * height. 
+Note: Let the user input the data for base and height.
+
+Task 2:Calculate and print the perimeter of a rectangle with a length of 12 units and width of 8 units using the formula perimeter = 2 * (length + width).
+
+Task 3: Calculate the total cost of buying 4 apples at $0.75 each and 3 bananas at $0.50 each.
+
+Task 4: Divide 65 by 5 and then raise the result to the power of 2.
+
+Task 5: Calculate the percentage of a test score where the student got 18 out of 20 correct.
+
+Note: Write your Python code to perform these calculations and print the results. Make sure to include comments to explain each calculation. Test your program to verify that it gives the correct results.
+
+
+
+
+Scratchers
+
+Task 1: Your assignment is to take your interactive story from the previous assignment and add sound effects and background music to it.
+Task 2: Use the "Play Sound," "Start Sound," and "Stop All Sounds" blocks to make your project more engaging.
+Task 3: Think about how different sounds can enhance different parts of your project. 

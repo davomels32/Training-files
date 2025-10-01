@@ -1,0 +1,40 @@
+Week 1: Understanding the Web & HTML Basics 
+ HTTP, client-server model, HTML structure
+Practice (40 min): Create a simple webpage with headings, paragraphs, lists, links, and images
+Week 2: Advanced HTML Elements (Forms & Tables) (1 hour)
+Theory (15 min): Forms (inputs, buttons, labels), Tables (rows, columns, styling basics)
+Practice (45 min): Build a contact form and a basic data table
+Week 3: Introduction to CSS (1 hour)
+Theory (20 min): CSS syntax, selectors, colors, typography, box model
+Practice (40 min): Style a basic webpage with font styles, colors, and spacing
+Week 4: CSS Layout Fundamentals (1 hour)
+Theory (15 min): Display properties (block, inline, inline-block), positioning
+Practice (45 min): Arrange elements using different positioning techniques
+Week 5: Flexbox Basics (1 hour)
+Theory (20 min): Understanding Flexbox (flex container, flex items)
+Practice (40 min): Align items using Flexbox
+Week 6: Flexbox Advanced Layouts (1 hour)
+Practice (60 min):
+Create a multi-column layout with Flexbox
+Adjust spacing, alignment, and responsiveness
+Week 7: Grid Layout Basics (1 hour)
+Theory (20 min): Grid container, grid items, rows & columns
+Practice (40 min): Create a simple 2-column layout using CSS Grid
+Week 8: Grid Advanced & Responsive Design Basics (1 hour)
+Theory (20 min): Grid alignment, media queries, mobile-first design
+Practice (40 min): Build a 3-column responsive layout
+Week 9: Styling a Navigation Bar (1 hour)
+Practice (60 min):
+Create a responsive navigation bar
+Add hover effects and styling
+Week 10: Building a Static Product Listing Page (1 hour)
+Practice (60 min):
+Structure an HTML product listing page
+Apply CSS styles for spacing and alignment
+Week 11: Adding a Footer & Page Styling (1 hour)
+Practice (60 min):
+Design and style a footer
+Improve overall page styling
+Week 12: CSS Transitions & Animations (1 hour)
+Theory (15 min): Adding hover effects, animations, and smooth scrolling
+Practice (45 min): Implement transitions and animations for interactivity
